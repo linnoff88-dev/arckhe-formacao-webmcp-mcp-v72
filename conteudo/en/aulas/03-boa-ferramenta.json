@@ -141,7 +141,7 @@
         {
           "rot": "Terminal · check the tools",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nnode teste-ferramentas.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nnode teste-ferramentas.mjs; echo \"saída: $?\""
         },
         {
           "rot": "File · kit/teste-ferramentas.mjs",
@@ -275,7 +275,7 @@
         },
         {
           "t": "Course 2: the same tool design inside the page (WebMCP)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-mcp-v72/
         }
       ]
     }

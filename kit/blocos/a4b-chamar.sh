@@ -1,4 +1,4 @@
-cd ~/projetos/formacao-webmcp-mcp-v72/kit
+cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit
 PORTA=3333 node http.mjs & PID=$!; sleep 1
 META='"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientInfo":{"name":"curl","version":"1.0.0"},"io.modelcontextprotocol/clientCapabilities":{}}'
 chamar() {  # $1 = valor do cabeçalho Mcp-Name (vazio = sem o cabeçalho)

@@ -98,7 +98,7 @@
         {
           "rot": "Terminal · server/discover",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nPORTA=3333 node http.mjs & PID=$!; sleep 1\ncurl -s -X POST http://127.0.0.1:3333/mcp \\\n  -H 'Content-Type: application/json' \\\n  -H 'Accept: application/json, text/event-stream' \\\n  -H 'MCP-Protocol-Version: 2026-07-28' \\\n  -H 'Mcp-Method: server/discover' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"server/discover\",\"params\":{\"_meta\":{\n       \"io.modelcontextprotocol/protocolVersion\":\"2026-07-28\",\n       \"io.modelcontextprotocol/clientInfo\":{\"name\":\"curl\",\"version\":\"1.0.0\"},\n       \"io.modelcontextprotocol/clientCapabilities\":{}}}}' | grep '\"supportedVersions\"'\nS=$?; kill $PID; wait $PID 2>/dev/null; echo \"saída: $S\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nPORTA=3333 node http.mjs & PID=$!; sleep 1\ncurl -s -X POST http://127.0.0.1:3333/mcp \\\n  -H 'Content-Type: application/json' \\\n  -H 'Accept: application/json, text/event-stream' \\\n  -H 'MCP-Protocol-Version: 2026-07-28' \\\n  -H 'Mcp-Method: server/discover' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"server/discover\",\"params\":{\"_meta\":{\n       \"io.modelcontextprotocol/protocolVersion\":\"2026-07-28\",\n       \"io.modelcontextprotocol/clientInfo\":{\"name\":\"curl\",\"version\":\"1.0.0\"},\n       \"io.modelcontextprotocol/clientCapabilities\":{}}}}' | grep '\"supportedVersions\"'\nS=$?; kill $PID; wait $PID 2>/dev/null; echo \"saída: $S\""
         }
       ],
       "saida": {
@@ -119,7 +119,7 @@
         {
           "rot": "Terminal · tools/call a mano",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nPORTA=3333 node http.mjs & PID=$!; sleep 1\nMETA='\"_meta\":{\"io.modelcontextprotocol/protocolVersion\":\"2026-07-28\",\"io.modelcontextprotocol/clientInfo\":{\"name\":\"curl\",\"version\":\"1.0.0\"},\"io.modelcontextprotocol/clientCapabilities\":{}}'\nchamar() {  # $1 = valor del encabezado Mcp-Name (vacío = sin el encabezado)\n  curl -s -w ' [HTTP %{http_code}]\\n' -X POST http://127.0.0.1:3333/mcp \\\n    -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \\\n    -H 'MCP-Protocol-Version: 2026-07-28' -H 'Mcp-Method: tools/call' ${1:+-H \"Mcp-Name: $1\"} \\\n    -d '{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"buscar_turmas\",\"arguments\":{\"termo\":\"mcp\"},'\"$META\"'}}'\n}\necho \"## com Mcp-Name\"; chamar buscar_turmas\necho \"## sem Mcp-Name\"; chamar \"\"\nkill $PID; wait $PID 2>/dev/null"
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nPORTA=3333 node http.mjs & PID=$!; sleep 1\nMETA='\"_meta\":{\"io.modelcontextprotocol/protocolVersion\":\"2026-07-28\",\"io.modelcontextprotocol/clientInfo\":{\"name\":\"curl\",\"version\":\"1.0.0\"},\"io.modelcontextprotocol/clientCapabilities\":{}}'\nchamar() {  # $1 = valor del encabezado Mcp-Name (vacío = sin el encabezado)\n  curl -s -w ' [HTTP %{http_code}]\\n' -X POST http://127.0.0.1:3333/mcp \\\n    -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \\\n    -H 'MCP-Protocol-Version: 2026-07-28' -H 'Mcp-Method: tools/call' ${1:+-H \"Mcp-Name: $1\"} \\\n    -d '{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"buscar_turmas\",\"arguments\":{\"termo\":\"mcp\"},'\"$META\"'}}'\n}\necho \"## com Mcp-Name\"; chamar buscar_turmas\necho \"## sem Mcp-Name\"; chamar \"\"\nkill $PID; wait $PID 2>/dev/null"
         }
       ],
       "saida": {
@@ -140,7 +140,7 @@
         {
           "rot": "Terminal · cliente 2025",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nPORTA=3333 node http.mjs & PID=$!; sleep 1\nC=${TMPDIR:-/tmp}/cabecalhos-mcp.txt\n# un cliente de la revisión 2025-11-25 todavía abre con initialize; el mismo servidor responde\ncurl -s -D \"$C\" -X POST http://127.0.0.1:3333/mcp \\\n  -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2025-11-25\",\"capabilities\":{},\"clientInfo\":{\"name\":\"antigo\",\"version\":\"1.0.0\"}}}' \\\n  | grep -o '\"protocolVersion\":\"[^\"]*\"'\necho \"Mcp-Session-Id na resposta: $(grep -ci '^mcp-session-id' \"$C\")\"\nrm -f \"$C\"; kill $PID; wait $PID 2>/dev/null"
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nPORTA=3333 node http.mjs & PID=$!; sleep 1\nC=${TMPDIR:-/tmp}/cabecalhos-mcp.txt\n# un cliente de la revisión 2025-11-25 todavía abre con initialize; el mismo servidor responde\ncurl -s -D \"$C\" -X POST http://127.0.0.1:3333/mcp \\\n  -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2025-11-25\",\"capabilities\":{},\"clientInfo\":{\"name\":\"antigo\",\"version\":\"1.0.0\"}}}' \\\n  | grep -o '\"protocolVersion\":\"[^\"]*\"'\necho \"Mcp-Session-Id na resposta: $(grep -ci '^mcp-session-id' \"$C\")\"\nrm -f \"$C\"; kill $PID; wait $PID 2>/dev/null"
         }
       ],
       "saida": {

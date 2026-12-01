@@ -72,7 +72,7 @@
         {
           "rot": "Terminal · install",
           "icone": "terminal",
-          "conteudo": "git clone https://github.com/linnoff88-dev/formacao-webmcp-mcp-v72 ~/projetos/formacao-webmcp-mcp-v72\ncd ~/projetos/formacao-webmcp-mcp-v72/kit\nnpm ci                      # installs the versions from package-lock.json\nnpm ls --depth=0"
+          "conteudo": "git clone https://github.com/linnoff88-dev/arckhe-formacao-webmcp-mcp-v72 ~/projetos/formacao-webmcp-mcp-v72\ncd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nnpm ci                      # installs the versions from package-lock.json\nnpm ls --depth=0"
         }
       ],
       "saida": {
@@ -80,7 +80,7 @@
         "abas": [
           {
             "rot": "Captured output (10/19/2026)",
-            "html": "<pre>Cloning into '~/projetos/formacao-webmcp-mcp-v72'...\n\nadded 19 packages, and audited 20 packages in 3s\n\n2 packages are looking for funding\n  run `npm fund` for details\n\nfound 0 vulnerabilities\nkit-servidor-mcp@1.0.0 ~/projetos/formacao-webmcp-mcp-v72/kit\n├── @modelcontextprotocol/client@2.3.1\n├── @modelcontextprotocol/ext-apps@2.0.3\n├── @modelcontextprotocol/node@2.1.1\n├── @modelcontextprotocol/server@2.3.1\n└── zod@4.6.7</pre><p>In the capture, the home folder was replaced with <code>~</code>; in your terminal the full path appears.</p>"
+            "html": "<pre>Cloning into '~/projetos/formacao-webmcp-mcp-v72'...\n\nadded 19 packages, and audited 20 packages in 3s\n\n2 packages are looking for funding\n  run `npm fund` for details\n\nfound 0 vulnerabilities\nkit-servidor-mcp@1.0.0 ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\n├── @modelcontextprotocol/client@2.3.1\n├── @modelcontextprotocol/ext-apps@2.0.3\n├── @modelcontextprotocol/node@2.1.1\n├── @modelcontextprotocol/server@2.3.1\n└── zod@4.6.7</pre><p>In the capture, the home folder was replaced with <code>~</code>; in your terminal the full path appears.</p>"
           }
         ]
       }
@@ -110,7 +110,7 @@
         {
           "rot": "Terminal · stdio test",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nnode teste-stdio.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nnode teste-stdio.mjs; echo \"saída: $?\""
         },
         {
           "rot": "File · kit/teste-stdio.mjs",
@@ -120,7 +120,7 @@
         {
           "rot": "Terminal · common error (without npm ci)",
           "icone": "terminal",
-          "conteudo": "cd \"$(mktemp -d)\" && cp ~/projetos/formacao-webmcp-mcp-v72/kit/*.mjs ~/projetos/formacao-webmcp-mcp-v72/kit/package.json .\nnode teste-stdio.mjs 2>&1 | grep -m1 -o \"ERR_MODULE_NOT_FOUND\\|Cannot find package '[^']*'\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd \"$(mktemp -d)\" && cp ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit/*.mjs ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit/package.json .\nnode teste-stdio.mjs 2>&1 | grep -m1 -o \"ERR_MODULE_NOT_FOUND\\|Cannot find package '[^']*'\"; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ],
       "saida": {
@@ -145,7 +145,7 @@
         {
           "rot": "Terminal · Inspector --cli",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nnpx -y @modelcontextprotocol/inspector@2.11.0 --cli node stdio.mjs \\\n  --method tools/call --tool-name buscar_turmas --tool-arg termo=html\necho \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nnpx -y @modelcontextprotocol/inspector@2.11.0 --cli node stdio.mjs \\\n  --method tools/call --tool-name buscar_turmas --tool-arg termo=html\necho \"saída: $?\""
         }
       ],
       "saida": {

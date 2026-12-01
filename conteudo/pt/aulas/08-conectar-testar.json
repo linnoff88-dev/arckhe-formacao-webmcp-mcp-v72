@@ -72,7 +72,7 @@
         {
           "rot": "Terminal · npm test",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nnpm test 2>&1 | grep -E \"^(✔|✖|ℹ (tests|pass|fail))\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nnpm test 2>&1 | grep -E \"^(✔|✖|ℹ (tests|pass|fail))\"; echo \"saída: ${PIPESTATUS[0]}\""
         },
         {
           "rot": "Arquivo · kit/teste.mjs",
@@ -98,12 +98,12 @@
         {
           "rot": "Terminal · Claude Code",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nclaude mcp add -s project turmas -- node \"$PWD/stdio.mjs\"\nclaude mcp get turmas"
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nclaude mcp add -s project turmas -- node \"$PWD/stdio.mjs\"\nclaude mcp get turmas"
         },
         {
           "rot": "Terminal · Codex",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\ncodex mcp add turmas -- node \"$PWD/stdio.mjs\"\ncodex mcp list"
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\ncodex mcp add turmas -- node \"$PWD/stdio.mjs\"\ncodex mcp list"
         }
       ],
       "saida": {
@@ -111,11 +111,11 @@
         "abas": [
           {
             "rot": "Claude Code (19/10/2026)",
-            "html": "<pre>Added stdio MCP server turmas with command: node /home/nmaldaner/projetos/formacao-webmcp-mcp-v72/kit/stdio.mjs to project config\nFile modified: /home/nmaldaner/projetos/formacao-webmcp-mcp-v72/kit/.mcp.json\nturmas:\n  Scope: Project config (shared via .mcp.json)\n  Status: ⏸ Pending approval (run `claude` to approve)\n  Type: stdio\n  Command: node\n  Args: /home/nmaldaner/projetos/formacao-webmcp-mcp-v72/kit/stdio.mjs\n  Environment:\n\nTo remove this server, run: claude mcp remove turmas -s project</pre><p>Rode <code>claude</code> uma vez nessa pasta e aprove o servidor <code>turmas</code>. Depois, <code>claude mcp list</code> deve mostrar a linha do servidor terminando em <code>✔ Connected</code> (formato visto em outros servidores; esta aprovaçêo nêo foi capturada).</p>"
+            "html": "<pre>Added stdio MCP server turmas with command: node /home/nmaldaner/projetos/arckhe-formacao-webmcp-mcp-v72/kit/stdio.mjs to project config\nFile modified: /home/nmaldaner/projetos/arckhe-formacao-webmcp-mcp-v72/kit/.mcp.json\nturmas:\n  Scope: Project config (shared via .mcp.json)\n  Status: ⏸ Pending approval (run `claude` to approve)\n  Type: stdio\n  Command: node\n  Args: /home/nmaldaner/projetos/arckhe-formacao-webmcp-mcp-v72/kit/stdio.mjs\n  Environment:\n\nTo remove this server, run: claude mcp remove turmas -s project</pre><p>Rode <code>claude</code> uma vez nessa pasta e aprove o servidor <code>turmas</code>. Depois, <code>claude mcp list</code> deve mostrar a linha do servidor terminando em <code>✔ Connected</code> (formato visto em outros servidores; esta aprovaçêo nêo foi capturada).</p>"
           },
           {
             "rot": "Codex (19/10/2026)",
-            "html": "<pre>Added global MCP server 'turmas'.\nName    Command  Args                                                            Env  Cwd  Status   Auth       \nturmas  node     /home/nmaldaner/projetos/formacao-webmcp-mcp-v72/kit/stdio.mjs  -    -    enabled  Unsupported</pre><p>O comando gravou no <code>config.toml</code> do Codex um bloco <code>[mcp_servers.turmas]</code> com <code>command = \"node\"</code> e o caminho do <code>stdio.mjs</code>. Captura feita com uma pasta de configuraçêo separada (CODEX_HOME), para nêo mexer na configuraçêo do autor.</p>"
+            "html": "<pre>Added global MCP server 'turmas'.\nName    Command  Args                                                            Env  Cwd  Status   Auth       \nturmas  node     /home/nmaldaner/projetos/arckhe-formacao-webmcp-mcp-v72/kit/stdio.mjs  -    -    enabled  Unsupported</pre><p>O comando gravou no <code>config.toml</code> do Codex um bloco <code>[mcp_servers.turmas]</code> com <code>command = \"node\"</code> e o caminho do <code>stdio.mjs</code>. Captura feita com uma pasta de configuraçêo separada (CODEX_HOME), para nêo mexer na configuraçêo do autor.</p>"
           }
         ]
       }
@@ -240,7 +240,7 @@
         {
           "rot": "Terminal · validar",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nmcp-publisher validate      # lê server.json da pasta; nêo publica nada\necho \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nmcp-publisher validate      # lê server.json da pasta; nêo publica nada\necho \"saída: $?\""
         }
       ],
       "saida": {
@@ -474,7 +474,7 @@
       "links": [
         {
           "t": "Próximo curso: WebMCP no seu site (curso 2)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-mcp-v72/
         },
         {
           "t": "SDK v2: testar um servidor",
@@ -486,11 +486,11 @@
         },
         {
           "t": "Evals e verificaçêo a fundo (LOOP-R Engenharia)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-mcp-v72/
         },
         {
           "t": "Tríade letal e segurança do loop (LOOP-R Engenharia)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-mcp-v72/
         }
       ]
     }

@@ -6,7 +6,7 @@ added 19 packages, and audited 20 packages in 3s
   run `npm fund` for details
 
 found 0 vulnerabilities
-kit-servidor-mcp@1.0.0 ~/projetos/formacao-webmcp-mcp-v72/kit
+kit-servidor-mcp@1.0.0 ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit
 ├── @modelcontextprotocol/client@2.3.1
 ├── @modelcontextprotocol/ext-apps@2.0.3
 ├── @modelcontextprotocol/node@2.1.1

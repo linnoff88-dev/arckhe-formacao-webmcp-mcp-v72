@@ -1,4 +1,4 @@
-cd ~/projetos/formacao-webmcp-mcp-v72/kit
+cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit
 PORTA=3333 node http.mjs & PID=$!; sleep 1
 curl -s -X POST http://127.0.0.1:3333/mcp \
   -H 'Content-Type: application/json' \

@@ -142,7 +142,7 @@
         {
           "rot": "Terminal · list",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nnode listar.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nnode listar.mjs; echo \"saída: $?\""
         },
         {
           "rot": "File · kit/listar.mjs",
@@ -274,7 +274,7 @@
         },
         {
           "t": "Track course 0: how agents use a website",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-mcp-v72/
         }
       ]
     }

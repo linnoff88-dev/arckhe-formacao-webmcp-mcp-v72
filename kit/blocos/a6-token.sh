@@ -1,4 +1,4 @@
-cd ~/projetos/formacao-webmcp-mcp-v72/kit
+cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit
 export TOKEN_LEITURA=$(openssl rand -hex 16) TOKEN_RESERVA=$(openssl rand -hex 16)
 node http-auth.mjs & PID=$!; sleep 1
 echo "## sem token"

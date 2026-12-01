@@ -1,4 +1,4 @@
-cd ~/projetos/formacao-webmcp-mcp-v72/kit
+cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit
 PORTA=3333 node http.mjs & PID=$!; sleep 1
 C=${TMPDIR:-/tmp}/cabecalhos-mcp.txt
 # um cliente da revisêo 2025-11-25 ainda abre com initialize; o mesmo servidor responde

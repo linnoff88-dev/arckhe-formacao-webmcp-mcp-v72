@@ -92,12 +92,12 @@
         {
           "rot": "Terminal · el usuario dice sí",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nnode teste-confirmacao.mjs sim; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nnode teste-confirmacao.mjs sim; echo \"saída: $?\""
         },
         {
           "rot": "Terminal · el usuario dice no",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nnode teste-confirmacao.mjs nao; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nnode teste-confirmacao.mjs nao; echo \"saída: $?\""
         },
         {
           "rot": "Archivo · kit/teste-confirmacao.mjs",
@@ -127,7 +127,7 @@
         {
           "rot": "Terminal · cliente sin capacidad",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nnode teste-sem-capacidade.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nnode teste-sem-capacidade.mjs; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -280,7 +280,7 @@
         },
         {
           "t": "Curso 4: una acción con consecuencias pide a una persona (lado de la amenaza)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-mcp-v72/
         }
       ]
     }

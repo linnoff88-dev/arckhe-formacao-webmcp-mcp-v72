@@ -1,7 +1,7 @@
 {
   "id": "formacao-webmcp-mcp-v72",
   "lang": "es",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-mcp-v72/
   "nome": "Servidor MCP de tu servicio",
   "sub": "Formación WebMCP · curso 1",
   "volta": {
@@ -13,7 +13,7 @@
     "t": "Curso 1 de 6",
     "texto": "El lado del servidor: SDK oficial v2 (2.3.1) en la revisión 2026-07-28. El kit funciona sin costo y sin clave.",
     "link": "Abrir la carpeta kit/ en GitHub",
-    "href": "https://github.com/linnoff88-dev/formacao-webmcp-mcp-v72/tree/main/kit"
+    "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-mcp-v72/tree/main/kit"
   },
   "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://eventos.ARCKHÉ.pro/webmcp/\">eventos.ARCKHÉ.pro/webmcp</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · kit probado el 19/10/2026 con el SDK oficial de MCP 2.3.1",
   "videos": {},

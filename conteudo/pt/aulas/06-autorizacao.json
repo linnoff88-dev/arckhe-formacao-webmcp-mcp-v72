@@ -96,7 +96,7 @@
         {
           "rot": "Terminal · tokens",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nexport TOKEN_LEITURA=$(openssl rand -hex 16) TOKEN_RESERVA=$(openssl rand -hex 16)\nnode http-auth.mjs & PID=$!; sleep 1\necho \"## sem token\"\ncurl -s -o /dev/null -D - -X POST http://127.0.0.1:3334/mcp \\\n  -H 'Content-Type: application/json' -d '{}' | grep -i -e '^HTTP' -e '^www-authenticate'\necho \"## metadados do recurso (RFC 9728)\"\ncurl -s http://127.0.0.1:3334/.well-known/oauth-protected-resource/mcp; echo\necho \"## token de leitura\"; TOKEN=$TOKEN_LEITURA node teste-auth.mjs\necho \"## token de reserva\"; TOKEN=$TOKEN_RESERVA node teste-auth.mjs\nkill $PID; wait $PID 2>/dev/null"
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nexport TOKEN_LEITURA=$(openssl rand -hex 16) TOKEN_RESERVA=$(openssl rand -hex 16)\nnode http-auth.mjs & PID=$!; sleep 1\necho \"## sem token\"\ncurl -s -o /dev/null -D - -X POST http://127.0.0.1:3334/mcp \\\n  -H 'Content-Type: application/json' -d '{}' | grep -i -e '^HTTP' -e '^www-authenticate'\necho \"## metadados do recurso (RFC 9728)\"\ncurl -s http://127.0.0.1:3334/.well-known/oauth-protected-resource/mcp; echo\necho \"## token de leitura\"; TOKEN=$TOKEN_LEITURA node teste-auth.mjs\necho \"## token de reserva\"; TOKEN=$TOKEN_RESERVA node teste-auth.mjs\nkill $PID; wait $PID 2>/dev/null"
         },
         {
           "rot": "Arquivo · kit/teste-auth.mjs",
@@ -268,7 +268,7 @@
         },
         {
           "t": "Curso 4: servidor MCP seguro (ameaças)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-mcp-v72/
         }
       ]
     }

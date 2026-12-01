@@ -98,7 +98,7 @@
         {
           "rot": "Terminal · app-info",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-mcp-v72/kit\nnpx -y @modelcontextprotocol/inspector@2.11.0 --cli node app.mjs --method tools/list --app-info\necho \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-mcp-v72/kit\nnpx -y @modelcontextprotocol/inspector@2.11.0 --cli node app.mjs --method tools/list --app-info\necho \"saída: $?\""
         }
       ],
       "saida": {

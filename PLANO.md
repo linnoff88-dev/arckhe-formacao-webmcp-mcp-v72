@@ -67,7 +67,7 @@ Baseline dos repos de fonte (nêo alterados), 19/10/2026: webmcp-1-formacao eb03
 | 7 | mcp-apps | Ligar uma interface HTML a uma ferramenta com MCP Apps e conferir o vínculo sem abrir um cliente | ferramenta → `_meta.ui.resourceUri` → recurso `ui://` → iframe no host | a7 → `"hasApp":true,"toolName":"ver_turmas"` |
 | 8 | conectar-testar | Ligar o servidor ao Claude Code e ao Codex, rodar a bateria automática e preparar o server.json do Registry | servidor → testes → claude/codex → registry (preview) | `npm test` → `ℹ fail 0`; `claude mcp get turmas` → `Type: stdio`; mapa + gerador |
 
-Quiz: 3–5 perguntas por aula, certa em posições variadas (A/B/C/D) e sem ser a mais longa. Links da aula 8: curso seguinte `https://linnoff88-dev.github.io/ ameaça a fundo → `formacao-webmcp-seguranca-v72` (aula 5); tríade letal → `loop-r-eng-seguranca-v72`; evals → `loop-r-eng-verificacao-v72`.
+Quiz: 3–5 perguntas por aula, certa em posições variadas (A/B/C/D) e sem ser a mais longa. Links da aula 8: curso seguinte `https://linnoff88-dev.github.io/arckhe-formacao-webmcp-mcp-v72/ ameaça a fundo → `formacao-webmcp-seguranca-v72` (aula 5); tríade letal → `loop-r-eng-seguranca-v72`; evals → `loop-r-eng-verificacao-v72`.
 
 ## Fora deste curso (dono por link)
 WebMCP na página → curso 2 (`formacao-webmcp-site-v72`). Ameaças, prompt injection, tríade letal → curso 4 e LOOP-R. GEO/llms.txt → ARCKHÉSEO. Nada de nome de modelo como recomendaçêo.
